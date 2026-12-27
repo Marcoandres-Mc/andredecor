@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AndréDecor M&V | Diseño y Fabricación de Cortinas y Decoración</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR FIJO Y ELEGANTE -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo-svg-link" onclick="mostrarInicio(); return false;" aria-label="AndréDecor M&V Inicio">
+        <!-- LOGO MÁS ALTO Y MENOS ANCHO FIEL A LA IMAGEN -->
+        <svg viewBox="0 0 120 122" class="brand-logo-svg" xmlns="http://www.w3.org/2000/svg">
+          <path d="M60 4 L92 74 H74 L60 36 L46 74 H28 Z" fill="#231962"/>
+          <rect x="52" y="54" width="16" height="20" fill="#7B1868"/>
+          <text x="60" y="96" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="22" font-weight="700">
+            <tspan fill="#231962">André</tspan><tspan fill="#7B1868">Decor</tspan>
+          </text>
+          <line x1="16" y1="101" x2="104" y2="101" stroke="#231962" stroke-width="1.8"/>
+          <text x="60" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#231962" letter-spacing="1.5">M&amp;V</text>
+        </svg>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio" onclick="mostrarInicio(); return false;">Inicio</a>
+        <a href="#categorias" onclick="irASeccion('categorias'); return false;">Categorías</a>
+        <a href="#nosotros" onclick="irASeccion('nosotros'); return false;">Nosotros</a>
+        <a href="#contacto" onclick="irASeccion('contacto'); return false;">Contacto</a>
+        <a href="https://wa.me/51999673956?text=Hola%20Andr%C3%A9Decor%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n." target="_blank" class="btn-nav-wa">
+          <svg class="wa-icon-sm" viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2C8.268 2 2 8.268 2 16c0 2.473.646 4.888 1.874 7.018L2 30l7.185-1.884A13.936 13.936 0 0 0 16 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.455c-2.164 0-4.283-.582-6.136-1.682l-.44-.261-4.565 1.197 1.219-4.45-.286-.455A11.41 11.41 0 0 1 4.545 16C4.545 9.673 9.673 4.545 16 4.545S27.455 9.673 27.455 16 22.327 27.455 16 27.455zm6.277-8.573c-.344-.172-2.035-1.004-2.35-1.119-.316-.115-.546-.172-.775.172s-.89 1.119-1.091 1.348c-.201.23-.402.259-.746.087s-1.454-.536-2.769-1.709c-1.023-.912-1.714-2.039-1.915-2.383-.201-.344-.021-.53.151-.701.155-.154.344-.402.517-.603.172-.201.23-.344.344-.574.115-.23.057-.431-.029-.603-.086-.172-.775-1.866-1.062-2.555-.28-.671-.564-.58-.775-.591-.201-.01-.431-.012-.66-.012s-.603.086-.919.431c-.316.344-1.206 1.178-1.206 2.871s1.235 3.33 1.407 3.56c.172.23 2.43 3.71 5.887 5.202.822.355 1.464.567 1.964.726.826.262 1.577.225 2.171.136.662-.099 2.035-.832 2.322-1.635.287-.804.287-1.493.201-1.636-.086-.144-.316-.23-.66-.402z"/>
+          </svg>
+          Cotizar
+        </a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menú">☰</button>
+    </div>
+  </header>
+
+  <!-- ==================== VISTA PRINCIPAL (INICIO) ==================== -->
+  <main id="vista-inicio" class="view active">
+    <!-- HERO PRINCIPAL -->
+    <section id="inicio" class="hero">
+      <div class="hero-overlay"></div>
+      <img 
+        src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1600&q=80" 
+        alt="Sala elegante con cortinas AndréDecor" 
+        class="hero-bg"
+      />
+      <div class="container hero-content">
+        <span class="hero-badge">Diseño &bull; Fabricación &bull; Instalación</span>
+        <h1>Elegancia y confort en cada ventana de tu hogar</h1>
+        <p>
+          Diseñamos y fabricamos todo tipo de cortinas, rollers, persianas, stores y forros para muebles con la mejor calidad, al mejor precio y con garantía.
+        </p>
+        <div class="hero-actions">
+          <a href="#categorias" class="btn-primary">Ver Categorías</a>
+          <a href="#contacto" class="btn-outline">Contáctanos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROPUESTA DE VALOR -->
+    <section class="features-bar">
+      <div class="container features-grid">
+        <div class="feature-item">
+          <span class="feature-icon">✦</span>
+          <div>
+            <h3>Diseño a Medida</h3>
+            <p>Asesoría personalizada en telas, texturas y colores para tu espacio.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">✦</span>
+          <div>
+            <h3>Instalación Profesional</h3>
+            <p>Servicio técnico de instalación y mantenimiento garantizado.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">✦</span>
+          <div>
+            <h3>Calidad y Garantía</h3>
+            <p>Materiales duraderos al mejor precio del mercado en Barranco y todo Lima.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORÍAS DE SERVICIOS -->
+    <section id="categorias" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle">Nuestros Servicios</span>
+          <h2>Explora por Categoría</h2>
+          <p>Selecciona cualquier categoría para abrir su página completa con explicación detallada y servicios realizados anteriormente.</p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Se genera dinámicamente desde script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN NOSOTROS -->
+    <section id="nosotros" class="section bg-soft">
+      <div class="container about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=900&q=80" alt="Interiorismo con cortinas modernas" />
+          <div class="about-accent-box">
+            <strong>M&amp;V</strong>
+            <span>Calidad Garantizada</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="subtitle">Sobre AndréDecor M&amp;V</span>
+          <h2>Transformamos tus espacios con estilo y precisión</h2>
+          <p>
+            En <strong>AndréDecor</strong> nos dedicamos al diseño, confección e instalación de cortinas modernas, sistemas roller, persianas, stores y forros a medida para muebles.
+          </p>
+          <p>
+            Cuidamos cada detalle desde la toma de medidas hasta el acabado final, brindando además servicio de <strong>instalaciones y mantenimiento</strong> para que tus ambientes luzcan siempre impecables.
+          </p>
+          <ul class="about-list">
+            <li>✓ Atención personalizada por <strong>Marcos Herrera</strong></li>
+            <li>✓ Amplia variedad de telas, colores y sistemas motorizados o manuales</li>
+            <li>✓ Presupuestos transparentes y entrega puntual</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO & WHATSAPP -->
+    <section id="contacto" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="subtitle light">Atención Directa</span>
+          <h2>¿Listo para renovar tus ambientes?</h2>
+          <p>Escríbenos directamente por WhatsApp para recibir asesoría gratuita y agendar una visita o cotización.</p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <span class="c-icon wa-circle">
+                <svg viewBox="0 0 32 32" fill="#FFFFFF" width="22" height="22" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M16 2C8.268 2 2 8.268 2 16c0 2.473.646 4.888 1.874 7.018L2 30l7.185-1.884A13.936 13.936 0 0 0 16 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.455c-2.164 0-4.283-.582-6.136-1.682l-.44-.261-4.565 1.197 1.219-4.45-.286-.455A11.41 11.41 0 0 1 4.545 16C4.545 9.673 9.673 4.545 16 4.545S27.455 9.673 27.455 16 22.327 27.455 16 27.455zm6.277-8.573c-.344-.172-2.035-1.004-2.35-1.119-.316-.115-.546-.172-.775.172s-.89 1.119-1.091 1.348c-.201.23-.402.259-.746.087s-1.454-.536-2.769-1.709c-1.023-.912-1.714-2.039-1.915-2.383-.201-.344-.021-.53.151-.701.155-.154.344-.402.517-.603.172-.201.23-.344.344-.574.115-.23.057-.431-.029-.603-.086-.172-.775-1.866-1.062-2.555-.28-.671-.564-.58-.775-.591-.201-.01-.431-.012-.66-.012s-.603.086-.919.431c-.316.344-1.206 1.178-1.206 2.871s1.235 3.33 1.407 3.56c.172.23 2.43 3.71 5.887 5.202.822.355 1.464.567 1.964.726.826.262 1.577.225 2.171.136.662-.099 2.035-.832 2.322-1.635.287-.804.287-1.493.201-1.636-.086-.144-.316-.23-.66-.402z"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Teléfono / WhatsApp</strong>
+                <p>999 673 956</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="c-icon">✉️</span>
+              <div>
+                <strong>Correo Electrónico</strong>
+                <p>andredecor12@gmail.com</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="c-icon">📍</span>
+              <div>
+                <strong>Dirección</strong>
+                <p>Jr. Unión Stand B 12# 147 - Barranco</p>
+              </div>
+            </div>
+            <div class="contact-card">
+              <span class="c-icon">👤</span>
+              <div>
+                <strong>Contacto Directo</strong>
+                <p>Marcos Herrera</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORMULARIO DIRECTO A WHATSAPP -->
+        <div class="whatsapp-box">
+          <div class="wa-box-header">
+            <svg viewBox="0 0 32 32" fill="#25D366" width="32" height="32" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2C8.268 2 2 8.268 2 16c0 2.473.646 4.888 1.874 7.018L2 30l7.185-1.884A13.936 13.936 0 0 0 16 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.455c-2.164 0-4.283-.582-6.136-1.682l-.44-.261-4.565 1.197 1.219-4.45-.286-.455A11.41 11.41 0 0 1 4.545 16C4.545 9.673 9.673 4.545 16 4.545S27.455 9.673 27.455 16 22.327 27.455 16 27.455zm6.277-8.573c-.344-.172-2.035-1.004-2.35-1.119-.316-.115-.546-.172-.775.172s-.89 1.119-1.091 1.348c-.201.23-.402.259-.746.087s-1.454-.536-2.769-1.709c-1.023-.912-1.714-2.039-1.915-2.383-.201-.344-.021-.53.151-.701.155-.154.344-.402.517-.603.172-.201.23-.344.344-.574.115-.23.057-.431-.029-.603-.086-.172-.775-1.866-1.062-2.555-.28-.671-.564-.58-.775-.591-.201-.01-.431-.012-.66-.012s-.603.086-.919.431c-.316.344-1.206 1.178-1.206 2.871s1.235 3.33 1.407 3.56c.172.23 2.43 3.71 5.887 5.202.822.355 1.464.567 1.964.726.826.262 1.577.225 2.171.136.662-.099 2.035-.832 2.322-1.635.287-.804.287-1.493.201-1.636-.086-.144-.316-.23-.66-.402z"/>
+            </svg>
+            <h3>Solicita tu cotización por WhatsApp</h3>
+          </div>
+          <p>Completa estos datos y te enviaremos atención inmediata.</p>
+          <form id="waForm" onsubmit="enviarWhatsApp(event)">
+            <div class="form-group">
+              <label for="waNombre">Tu nombre</label>
+              <input type="text" id="waNombre" required placeholder="Ej. Ana Torres" />
+            </div>
+            <div class="form-group">
+              <label for="waServicio">Categoría de interés</label>
+              <select id="waServicio">
+                <option value="Cortinas">Cortinas</option>
+                <option value="Roller">Roller</option>
+                <option value="Persianas">Persianas</option>
+                <option value="Stores">Stores</option>
+                <option value="Forro para muebles">Forro para muebles</option>
+                <option value="Instalación y Mantenimiento">Instalación y Mantenimiento</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="waMensaje">Cuéntanos qué necesitas</label>
+              <textarea id="waMensaje" rows="3" placeholder="Medidas aproximadas, ambiente o consulta..."></textarea>
+            </div>
+            <button type="submit" class="btn-wa-submit">
+              <svg class="wa-icon-sm" viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                <path d="M16 2C8.268 2 2 8.268 2 16c0 2.473.646 4.888 1.874 7.018L2 30l7.185-1.884A13.936 13.936 0 0 0 16 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.455c-2.164 0-4.283-.582-6.136-1.682l-.44-.261-4.565 1.197 1.219-4.45-.286-.455A11.41 11.41 0 0 1 4.545 16C4.545 9.673 9.673 4.545 16 4.545S27.455 9.673 27.455 16 22.327 27.455 16 27.455zm6.277-8.573c-.344-.172-2.035-1.004-2.35-1.119-.316-.115-.546-.172-.775.172s-.89 1.119-1.091 1.348c-.201.23-.402.259-.746.087s-1.454-.536-2.769-1.709c-1.023-.912-1.714-2.039-1.915-2.383-.201-.344-.021-.53.151-.701.155-.154.344-.402.517-.603.172-.201.23-.344.344-.574.115-.23.057-.431-.029-.603-.086-.172-.775-1.866-1.062-2.555-.28-.671-.564-.58-.775-.591-.201-.01-.431-.012-.66-.012s-.603.086-.919.431c-.316.344-1.206 1.178-1.206 2.871s1.235 3.33 1.407 3.56c.172.23 2.43 3.71 5.887 5.202.822.355 1.464.567 1.964.726.826.262 1.577.225 2.171.136.662-.099 2.035-.832 2.322-1.635.287-.804.287-1.493.201-1.636-.086-.144-.316-.23-.66-.402z"/>
+              </svg>
+              Enviar mensaje por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== PÁGINA INDIVIDUAL DE CATEGORÍA ==================== -->
+  <section id="vista-categoria" class="view cat-page">
+    <!-- BANNER DE LA CATEGORÍA -->
+    <div class="cat-page-hero">
+      <img id="catPageImg" src="" alt="Categoría AndréDecor" />
+      <div class="cat-page-overlay">
+        <div class="container">
+          <button type="button" class="btn-volver" onclick="mostrarInicio()">
+            ← Volver a Inicio
+          </button>
+          <span class="hero-badge" id="catPageTag">Categoría</span>
+          <h1 id="catPageTitle">Título de Categoría</h1>
+          <p id="catPageResumen"></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- EXPLICACIÓN Y DESCRIPCIÓN -->
+    <div class="container cat-page-body">
+      <!-- Navegador rápido entre páginas de categorías -->
+      <div class="cat-quick-nav" id="catQuickNav"></div>
+
+      <div class="cat-detail-grid">
+        <div class="cat-explanation">
+          <span class="subtitle">¿En qué consiste?</span>
+          <h2>Descripción y Características</h2>
+          <p id="catPageDesc"></p>
+          <ul id="catPageBeneficios" class="cat-benefits-list"></ul>
+        </div>
+        <div class="cat-cta-box">
+          <h3>¿Deseas este servicio en tu hogar u oficina?</h3>
+          <p>Te asesoramos con medidas, muestras de telas y presupuesto sin compromiso.</p>
+          <a id="catPageWaBtn" href="#" target="_blank" class="btn-wa-submit">
+            <svg class="wa-icon-sm" viewBox="0 0 32 32" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16 2C8.268 2 2 8.268 2 16c0 2.473.646 4.888 1.874 7.018L2 30l7.185-1.884A13.936 13.936 0 0 0 16 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.455c-2.164 0-4.283-.582-6.136-1.682l-.44-.261-4.565 1.197 1.219-4.45-.286-.455A11.41 11.41 0 0 1 4.545 16C4.545 9.673 9.673 4.545 16 4.545S27.455 9.673 27.455 16 22.327 27.455 16 27.455zm6.277-8.573c-.344-.172-2.035-1.004-2.35-1.119-.316-.115-.546-.172-.775.172s-.89 1.119-1.091 1.348c-.201.23-.402.259-.746.087s-1.454-.536-2.769-1.709c-1.023-.912-1.714-2.039-1.915-2.383-.201-.344-.021-.53.151-.701.155-.154.344-.402.517-.603.172-.201.23-.344.344-.574.115-.23.057-.431-.029-.603-.086-.172-.775-1.866-1.062-2.555-.28-.671-.564-.58-.775-.591-.201-.01-.431-.012-.66-.012s-.603.086-.919.431c-.316.344-1.206 1.178-1.206 2.871s1.235 3.33 1.407 3.56c.172.23 2.43 3.71 5.887 5.202.822.355 1.464.567 1.964.726.826.262 1.577.225 2.171.136.662-.099 2.035-.832 2.322-1.635.287-.804.287-1.493.201-1.636-.086-.144-.316-.23-.66-.402z"/>
+            </svg>
+            Cotizar por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- SERVICIOS PASADOS REALIZADOS -->
+      <div class="past-work-section">
+        <div class="section-header left">
+          <span class="subtitle">Portafolio de Experiencias</span>
+          <h2>Servicios Pasados Realizados</h2>
+          <p>Algunos de los proyectos completados para nuestros clientes en Lima.</p>
+        </div>
+        <div class="ejemplos-grid" id="catPageEjemplos"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <svg viewBox="0 0 120 122" class="brand-logo-svg footer-svg" xmlns="http://www.w3.org/2000/svg">
+        <path d="M60 4 L92 74 H74 L60 36 L46 74 H28 Z" fill="#FFFFFF"/>
+        <rect x="52" y="54" width="16" height="20" fill="#B5389C"/>
+        <text x="60" y="96" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="22" font-weight="700">
+          <tspan fill="#FFFFFF">André</tspan><tspan fill="#E598D5">Decor</tspan>
+        </text>
+        <line x1="16" y1="101" x2="104" y2="101" stroke="#FFFFFF" stroke-width="1.8"/>
+        <text x="60" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#D8D4EB" letter-spacing="1.5">M&amp;V</text>
+      </svg>
+      <p>Jr. Unión Stand B 12# 147 - Barranco &bull; Tel: 999 673 956 &bull; andredecor12@gmail.com</p>
+      <p class="copyright">&copy; 2026 AndréDecor M&amp;V. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE CON LOGO OFICIAL DE WHATSAPP -->
+  <a 
+    href="https://wa.me/51999673956?text=Hola%20Andr%C3%A9Decor%2C%20deseo%20informaci%C3%B3n%20sobre%20sus%20servicios." 
+    target="_blank" 
+    class="floating-wa" 
+    aria-label="Contactar por WhatsApp"
+    title="Escríbenos por WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" fill="currentColor" width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M16 2C8.268 2 2 8.268 2 16c0 2.473.646 4.888 1.874 7.018L2 30l7.185-1.884A13.936 13.936 0 0 0 16 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm0 25.455c-2.164 0-4.283-.582-6.136-1.682l-.44-.261-4.565 1.197 1.219-4.45-.286-.455A11.41 11.41 0 0 1 4.545 16C4.545 9.673 9.673 4.545 16 4.545S27.455 9.673 27.455 16 22.327 27.455 16 27.455zm6.277-8.573c-.344-.172-2.035-1.004-2.35-1.119-.316-.115-.546-.172-.775.172s-.89 1.119-1.091 1.348c-.201.23-.402.259-.746.087s-1.454-.536-2.769-1.709c-1.023-.912-1.714-2.039-1.915-2.383-.201-.344-.021-.53.151-.701.155-.154.344-.402.517-.603.172-.201.23-.344.344-.574.115-.23.057-.431-.029-.603-.086-.172-.775-1.866-1.062-2.555-.28-.671-.564-.58-.775-.591-.201-.01-.431-.012-.66-.012s-.603.086-.919.431c-.316.344-1.206 1.178-1.206 2.871s1.235 3.33 1.407 3.56c.172.23 2.43 3.71 5.887 5.202.822.355 1.464.567 1.964.726.826.262 1.577.225 2.171.136.662-.099 2.035-.832 2.322-1.635.287-.804.287-1.493.201-1.636-.086-.144-.316-.23-.66-.402z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
