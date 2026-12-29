@@ -8,6 +8,7 @@
   <link rel="canonical" href="https://www.andredecor.com/" />
   <link rel="stylesheet" href="styles.css" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="./img/icono.jpeg" type="image/jpeg" />
 </head>
 <body>
 
@@ -274,21 +275,150 @@
       </div>
     </div>
   </section>
+  <!-- SECCIÓN PREGUNTAS FRECUENTES (ANTES DEL FOOTER) -->
+  <section id="faq" class="section faq-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Resolvemos tus dudas</span>
+        <h2>Preguntas Frecuentes</h2>
+        <p>Todo lo que necesitas saber antes de solicitar tu visita o cotización.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Realizan visita y toma de medidas a domicilio?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí, vamos a tu hogar u oficina en Barranco y todo Lima para tomar las medidas exactas y llevarte muestras de telas, colores y texturas.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Cuánto tiempo demora la confección e instalación?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>El tiempo promedio es de 3 a 7 días hábiles dependiendo del tipo de servicio (cortinas, rollers, persianas, stores o forros para muebles) y la cantidad de ambientes.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>¿Los trabajos incluyen instalación y garantía?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí, todos nuestros productos se entregan con instalación profesional y garantía de confección, materiales y funcionamiento.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button type="button" class="faq-question" onclick="toggleFaq(this)">
+            <span>¿También hacen mantenimiento o reparación de cortinas y rollers?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí, brindamos servicio técnico especializado: cambio de cadenas, frenos, soportes, nivelación, lavado profundo y reinstalación.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini banner de cierre -->
+      <div class="faq-cta-banner">
+        <div>
+          <h3>¿Tienes otra consulta?</h3>
+          <p>Escríbenos directamente y te asesoramos sin compromiso.</p>
+        </div>
+        <a href="https://wa.me/51999673956?text=Hola%20Andr%C3%A9Decor%2C%20tengo%20una%20consulta%20sobre%20sus%20servicios." target="_blank" rel="noopener noreferrer" class="btn-primary">
+          Hablar con un asesor
+        </a>
+      </div>
+    </div>
+  </section>
 
   <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <svg viewBox="0 0 120 122" class="brand-logo-svg footer-svg" xmlns="http://www.w3.org/2000/svg">
-        <path d="M60 4 L92 74 H74 L60 36 L46 74 H28 Z" fill="#FFFFFF"/>
-        <rect x="52" y="54" width="16" height="20" fill="#B5389C"/>
-        <text x="60" y="96" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="22" font-weight="700">
-          <tspan fill="#FFFFFF">André</tspan><tspan fill="#E598D5">Decor</tspan>
-        </text>
-        <line x1="16" y1="101" x2="104" y2="101" stroke="#FFFFFF" stroke-width="1.8"/>
-        <text x="60" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#D8D4EB" letter-spacing="1.5">M&amp;V</text>
-      </svg>
-      <p>Jr. Unión Stand B 12# 147 - Barranco &bull; Tel: 999 673 956 &bull; andredecor12@gmail.com</p>
-      <p class="copyright">&copy; 2026 AndréDecor M&amp;V. Todos los derechos reservados.</p>
+  <!-- FOOTER CREATIVO Y ELEGANTE -->
+  <footer class="footer footer-premium">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-top-grid">
+        <!-- Columna 1: Logo y esencia -->
+        <div class="footer-brand-col">
+          <svg viewBox="0 0 120 122" class="brand-logo-svg footer-svg" xmlns="http://www.w3.org/2000/svg">
+            <path d="M60 4 L92 74 H74 L60 36 L46 74 H28 Z" fill="#FFFFFF"/>
+            <rect x="52" y="54" width="16" height="20" fill="#B5389C"/>
+            <text x="60" y="96" text-anchor="middle" font-family="'Cormorant Garamond', serif" font-size="22" font-weight="700">
+              <tspan fill="#FFFFFF">André</tspan><tspan fill="#E598D5">Decor</tspan>
+            </text>
+            <line x1="16" y1="101" x2="104" y2="101" stroke="#FFFFFF" stroke-width="1.8"/>
+            <text x="60" y="116" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="800" fill="#D8D4EB" letter-spacing="1.5">M&amp;V</text>
+          </svg>
+          <p class="footer-tagline">
+            Elegancia a medida en cortinas, rollers, persianas, stores y forros para muebles.
+          </p>
+        </div>
+
+        <!-- Columna 2: Tarjetas creativas de Redes Sociales -->
+        <div class="footer-socials-col">
+          <span class="footer-label">Síguenos e inspírate</span>
+          <div class="social-cards-grid">
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/andre_decor__/" target="_blank" rel="noopener noreferrer" class="social-card social-ig">
+              <div class="social-icon-box">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                  <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 1.5A4.25 4.25 0 0 0 3.5 7.75v8.5A4.25 4.25 0 0 0 7.75 20.5h8.5a4.25 4.25 0 0 0 4.25-4.25v-8.5A4.25 4.25 0 0 0 16.25 3.5h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm5.25-2.1a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3z"/>
+                </svg>
+              </div>
+              <div class="social-text">
+                <strong>Instagram</strong>
+                <span>@andre_decor__</span>
+              </div>
+              <span class="social-arrow">↗</span>
+            </a>
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/profile.php?id=61598152084726" target="_blank" rel="noopener noreferrer" class="social-card social-fb">
+              <div class="social-icon-box">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                  <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.87.24-1.46 1.5-1.46h1.6V4.95c-.28-.04-1.23-.12-2.34-.12-2.31 0-3.9 1.41-3.9 4v2.17H7.7v3h2.66v8h3.14z"/>
+                </svg>
+              </div>
+              <div class="social-text">
+                <strong>Facebook</strong>
+                <span>AndréDecor M&amp;V</span>
+              </div>
+              <span class="social-arrow">↗</span>
+            </a>
+
+            <!-- TikTok -->
+            <a href="https://www.tiktok.com/@andredecor12" target="_blank" rel="noopener noreferrer" class="social-card social-tt">
+              <div class="social-icon-box">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.34 0 .66.06.96.16V8.99a6.34 6.34 0 0 0-.96-.08A6.34 6.34 0 0 0 3.15 15.2a6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.34-6.34V8.87a8.18 8.18 0 0 0 4.76 1.52V6.94c-.34 0-.67-.09-1-.25z"/>
+                </svg>
+              </div>
+              <div class="social-text">
+                <strong>TikTok</strong>
+                <span>@andredecor12</span>
+              </div>
+              <span class="social-arrow">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barra inferior de datos y copyright -->
+      <div class="footer-bottom-bar">
+        <div class="footer-contact-inline">
+          <span>📍 Jr. Unión Stand B 12# 147 - Barranco</span>
+          <span>📞 999 673 956</span>
+          <span>✉️ andredecor12@gmail.com</span>
+        </div>
+        <p class="copyright">&copy; 2026 AndréDecor M&amp;V. Todos los derechos reservados.</p>
+      </div>
     </div>
   </footer>
 

@@ -335,3 +335,22 @@ function enviarWhatsApp(event) {
   const url = `https://wa.me/${NUMERO_WHATSAPP}?text=${encodeURIComponent(texto)}`;
   window.open(url, "_blank");
 }
+
+// ==================== ACORDEÓN DE PREGUNTAS FRECUENTES ====================
+function toggleFaq(button) {
+  const item = button.parentElement;
+  const answer = item.querySelector(".faq-answer");
+  const isOpen = item.classList.contains("open");
+
+  // Cerrar las demás preguntas
+  document.querySelectorAll(".faq-item").forEach((el) => {
+    el.classList.remove("open");
+    el.querySelector(".faq-answer").style.maxHeight = null;
+  });
+
+  // Abrir la seleccionada
+  if (!isOpen) {
+    item.classList.add("open");
+    answer.style.maxHeight = answer.scrollHeight + "px";
+  }
+}
